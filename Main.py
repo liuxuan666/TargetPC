@@ -27,7 +27,7 @@ rd = 42 # random seed
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 need_aug = False
 #Original data file
-pairs, cell_tissue = datacompile("../data/PepCell_Pairs.csv", neg_fold=5, seed=rd)
+pairs, cell_tissue = datacompile("./data/PepCell_Pairs.csv", neg_fold=5, seed=rd)
 PEP = pd.read_csv('./data/PEP.csv', index_col=0)
 PDB = "./data/3D_structure"
 CNV = pd.read_csv('./data/CNV.csv', index_col=0)
