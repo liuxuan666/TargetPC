@@ -1,4 +1,4 @@
-# OrderCombo
+# TargetPC
 Source code and data for "Knowledge-driven multimodal mutual learning for cell line-targeted anticancer peptide prediction".
 
 ![Framework of TargetPC](https://github.com/liuxuan666/TargetPC/blob/main/framework.png)  
