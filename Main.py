@@ -28,16 +28,16 @@ device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 need_aug = False
 #Original data file
 pairs, cell_tissue = datacompile("../data/PepCell_Pairs.csv", neg_fold=5, seed=rd)
-PEP = pd.read_csv('../data/PEP.csv', index_col=0)
-PDB = "../data/3D_structure"
-CNV = pd.read_csv('../data/CNV.csv', index_col=0)
-EXP = pd.read_csv('../data/EXP.csv', index_col=0)
+PEP = pd.read_csv('./data/PEP.csv', index_col=0)
+PDB = "./data/3D_structure"
+CNV = pd.read_csv('./data/CNV.csv', index_col=0)
+EXP = pd.read_csv('./data/EXP.csv', index_col=0)
 #Divide into CV/Independent set with three mode='rd','pep','cell'
 
 CV, Independent = split_by_ratio(pairs, test_ratio=0.2, mode='rd', seed=rd)
-# with open('../data/splits_rd.pkl', 'wb') as f:
+# with open('./data/splits_rd.pkl', 'wb') as f:
 #     pickle.dump((CV, Independent), f)
-# with open('../data/splits_cell.pkl', 'rb') as f:
+# with open('./data/splits_cell.pkl', 'rb') as f:
 #     CV, Independent = pickle.load(f)
 
 #%% Feature extraction of anti-cancer peptides and cell lines
