@@ -10,7 +10,7 @@ Source code and data for "Knowledge-driven multimodal mutual learning for cell l
 * DeepChem >= 2.4
 * RDkit >= 2024.09
 
-Chemberta-zinc base-v1 is a pre-trained deep learning model focused on structural analysis of chemical molecules, which can be downloaded from https://huggingface.co/seyonec/ChemBERTa-zinc-base-v1/tree/main.
+First, please extract the file "data/3D_structure.zip" from the original directory.
 
 The detailed conda environment for configuring the model can be found in "environment.yaml".
 
