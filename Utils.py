@@ -94,8 +94,8 @@ def split_by_ratio(df, test_ratio=0.1, mode='pep', seed=42):
     return CV, Indep
 
 
-def esm2_feature(data, batch_size=64, layer=12):
-    model, alphabet = esm.pretrained.esm2_t12_35M_UR50D()
+def esm2_feature(data, batch_size=64, layer=30):
+    model, alphabet = esm.pretrained.esm2_t30_150M_UR50D()
     model = model.eval().to(device)
     batch_converter = alphabet.get_batch_converter()
     # Generate per-sequence representations via averaging
